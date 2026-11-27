@@ -1,0 +1,757 @@
+{
+  "generatedAt": "2026-11-27T05:29:46.725Z",
+  "total": 2340,
+  "subjects": [
+    {
+      "key": "physics",
+      "name": "Physics",
+      "pdf": "physics-qrps.pdf",
+      "total": 790,
+      "chapters": [
+        {
+          "name": "Mathematics in Physics",
+          "branch": null,
+          "count": 12
+        },
+        {
+          "name": "Units & Dimensions",
+          "branch": null,
+          "count": 8
+        },
+        {
+          "name": "Motion in One Dimension",
+          "branch": null,
+          "count": 16
+        },
+        {
+          "name": "Motion in Two Dimensions",
+          "branch": null,
+          "count": 14
+        },
+        {
+          "name": "Laws of Motion",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Work, Power & Energy",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Center of Mass & Collision",
+          "branch": null,
+          "count": 29
+        },
+        {
+          "name": "Rotational Motion",
+          "branch": null,
+          "count": 41
+        },
+        {
+          "name": "Atomic Physics",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Nuclear Physics",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Dual Nature of Matter",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Kinetic Theory of Gases",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Thermal Properties of Matter",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Thermodynamics",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Mechanical Properties of Solids",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Mechanical Properties of Fluids",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Oscillations",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Electrostatics",
+          "branch": null,
+          "count": 50
+        },
+        {
+          "name": "Gravitation",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Capacitance",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Current Electricity",
+          "branch": null,
+          "count": 50
+        },
+        {
+          "name": "Magnetic Effects of Current",
+          "branch": null,
+          "count": 40
+        },
+        {
+          "name": "Magnetic Properties of Matter",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Electromagnetic Induction",
+          "branch": null,
+          "count": 19
+        },
+        {
+          "name": "Alternating Current",
+          "branch": null,
+          "count": 41
+        },
+        {
+          "name": "Wave Optics",
+          "branch": null,
+          "count": 40
+        },
+        {
+          "name": "Ray Optics",
+          "branch": null,
+          "count": 40
+        },
+        {
+          "name": "Semiconductors",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Waves & Sound",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Electromagnetic Waves",
+          "branch": null,
+          "count": 20
+        }
+      ],
+      "sets": [
+        {
+          "setNo": 1,
+          "chapters": [
+            "Mathematics in Physics",
+            "Units & Dimensions",
+            "Motion in One Dimension",
+            "Motion in Two Dimensions"
+          ],
+          "count": 50
+        },
+        {
+          "setNo": 2,
+          "chapters": [
+            "Laws of Motion",
+            "Work, Power & Energy"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 3,
+          "chapters": [
+            "Center of Mass & Collision",
+            "Rotational Motion"
+          ],
+          "count": 70
+        },
+        {
+          "setNo": 4,
+          "chapters": [
+            "Atomic Physics",
+            "Nuclear Physics",
+            "Dual Nature of Matter"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 5,
+          "chapters": [
+            "Kinetic Theory of Gases",
+            "Thermal Properties of Matter",
+            "Thermodynamics"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 6,
+          "chapters": [
+            "Mechanical Properties of Solids",
+            "Mechanical Properties of Fluids",
+            "Oscillations"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 7,
+          "chapters": [
+            "Electrostatics",
+            "Gravitation"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 8,
+          "chapters": [
+            "Capacitance",
+            "Current Electricity"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 9,
+          "chapters": [
+            "Magnetic Effects of Current",
+            "Magnetic Properties of Matter"
+          ],
+          "count": 70
+        },
+        {
+          "setNo": 10,
+          "chapters": [
+            "Electromagnetic Induction",
+            "Alternating Current"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 11,
+          "chapters": [
+            "Wave Optics",
+            "Ray Optics"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 12,
+          "chapters": [
+            "Semiconductors",
+            "Waves & Sound",
+            "Electromagnetic Waves"
+          ],
+          "count": 60
+        }
+      ]
+    },
+    {
+      "key": "chemistry",
+      "name": "Chemistry",
+      "pdf": "chemistry-qrps.pdf",
+      "total": 775,
+      "chapters": [
+        {
+          "name": "Some Basic Concepts of Chemistry",
+          "branch": "Physical Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Structure of Atom",
+          "branch": "Physical Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Solutions",
+          "branch": "Physical Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Electrochemistry",
+          "branch": "Physical Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Chemical Kinetics",
+          "branch": "Physical Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Chemical Equilibrium",
+          "branch": "Physical Chemistry",
+          "count": 30
+        },
+        {
+          "name": "Ionic Equilibrium",
+          "branch": "Physical Chemistry",
+          "count": 30
+        },
+        {
+          "name": "Redox Reactions",
+          "branch": "Physical Chemistry",
+          "count": 20
+        },
+        {
+          "name": "Thermodynamics",
+          "branch": "Physical Chemistry",
+          "count": 40
+        },
+        {
+          "name": "Classification of Elements & Periodicity",
+          "branch": "Inorganic Chemistry",
+          "count": 20
+        },
+        {
+          "name": "Chemical Bonding & Molecular Structure",
+          "branch": "Inorganic Chemistry",
+          "count": 40
+        },
+        {
+          "name": "IUPAC Nomenclature",
+          "branch": "Organic Chemistry",
+          "count": 10
+        },
+        {
+          "name": "General Organic Chemistry",
+          "branch": "Organic Chemistry",
+          "count": 50
+        },
+        {
+          "name": "Isomerism",
+          "branch": "Organic Chemistry",
+          "count": 20
+        },
+        {
+          "name": "Hydrocarbons",
+          "branch": "Organic Chemistry",
+          "count": 40
+        },
+        {
+          "name": "Haloalkanes & Haloarenes",
+          "branch": "Organic Chemistry",
+          "count": 40
+        },
+        {
+          "name": "Alcohols, Phenols & Ethers",
+          "branch": "Organic Chemistry",
+          "count": 40
+        },
+        {
+          "name": "Aldehydes & Ketones",
+          "branch": "Organic Chemistry",
+          "count": 63
+        },
+        {
+          "name": "Carboxylic Acid Derivatives",
+          "branch": "Organic Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Amines",
+          "branch": "Organic Chemistry",
+          "count": 27
+        },
+        {
+          "name": "Biomolecules",
+          "branch": "Organic Chemistry",
+          "count": 25
+        },
+        {
+          "name": "Coordination Compounds",
+          "branch": "Inorganic Chemistry",
+          "count": 25
+        },
+        {
+          "name": "d & f Block Elements",
+          "branch": "Inorganic Chemistry",
+          "count": 24
+        },
+        {
+          "name": "p Block Elements",
+          "branch": "Inorganic Chemistry",
+          "count": 27
+        },
+        {
+          "name": "Practical Chemistry",
+          "branch": "Inorganic Chemistry",
+          "count": 24
+        },
+        {
+          "name": "Purification & Characterisation",
+          "branch": "Organic Chemistry",
+          "count": 30
+        }
+      ],
+      "sets": [
+        {
+          "setNo": 1,
+          "chapters": [
+            "Some Basic Concepts of Chemistry",
+            "Structure of Atom"
+          ],
+          "count": 50
+        },
+        {
+          "setNo": 2,
+          "chapters": [
+            "Solutions",
+            "Electrochemistry",
+            "Chemical Kinetics"
+          ],
+          "count": 75
+        },
+        {
+          "setNo": 3,
+          "chapters": [
+            "Chemical Equilibrium",
+            "Ionic Equilibrium"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 4,
+          "chapters": [
+            "Redox Reactions",
+            "Thermodynamics"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 5,
+          "chapters": [
+            "Classification of Elements & Periodicity",
+            "Chemical Bonding & Molecular Structure"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 6,
+          "chapters": [
+            "IUPAC Nomenclature",
+            "General Organic Chemistry",
+            "Isomerism"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 7,
+          "chapters": [
+            "Hydrocarbons",
+            "Haloalkanes & Haloarenes"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 8,
+          "chapters": [
+            "Alcohols, Phenols & Ethers",
+            "Aldehydes & Ketones"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 9,
+          "chapters": [
+            "Carboxylic Acid Derivatives",
+            "Aldehydes & Ketones",
+            "Amines"
+          ],
+          "count": 75
+        },
+        {
+          "setNo": 10,
+          "chapters": [
+            "Biomolecules",
+            "Coordination Compounds"
+          ],
+          "count": 50
+        },
+        {
+          "setNo": 11,
+          "chapters": [
+            "d & f Block Elements",
+            "p Block Elements",
+            "Practical Chemistry"
+          ],
+          "count": 75
+        },
+        {
+          "setNo": 12,
+          "chapters": [
+            "Purification & Characterisation"
+          ],
+          "count": 30
+        }
+      ]
+    },
+    {
+      "key": "mathematics",
+      "name": "Mathematics",
+      "pdf": "mathematics-qrps.pdf",
+      "total": 775,
+      "chapters": [
+        {
+          "name": "Basics of Mathematics",
+          "branch": null,
+          "count": 5
+        },
+        {
+          "name": "Quadratic Equations",
+          "branch": null,
+          "count": 19
+        },
+        {
+          "name": "Sequences & Series",
+          "branch": null,
+          "count": 26
+        },
+        {
+          "name": "Trigonometry",
+          "branch": null,
+          "count": 50
+        },
+        {
+          "name": "Permutation & Combination",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Binomial Theorem",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Straight Lines",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Circles",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Parabola",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Ellipse",
+          "branch": null,
+          "count": 22
+        },
+        {
+          "name": "Hyperbola",
+          "branch": null,
+          "count": 18
+        },
+        {
+          "name": "Matrices",
+          "branch": null,
+          "count": 54
+        },
+        {
+          "name": "Determinants",
+          "branch": null,
+          "count": 6
+        },
+        {
+          "name": "Sets & Relations",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Functions",
+          "branch": null,
+          "count": 52
+        },
+        {
+          "name": "Inverse Trigonometry",
+          "branch": null,
+          "count": 8
+        },
+        {
+          "name": "Limits",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Continuity & Differentiability",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Application of Derivatives",
+          "branch": null,
+          "count": 40
+        },
+        {
+          "name": "Indefinite Integration",
+          "branch": null,
+          "count": 25
+        },
+        {
+          "name": "Definite Integration",
+          "branch": null,
+          "count": 40
+        },
+        {
+          "name": "Area Under Curves",
+          "branch": null,
+          "count": 20
+        },
+        {
+          "name": "Differential Equation",
+          "branch": null,
+          "count": 40
+        },
+        {
+          "name": "Three Dimensional Geometry",
+          "branch": null,
+          "count": 36
+        },
+        {
+          "name": "Vector Algebra",
+          "branch": null,
+          "count": 34
+        },
+        {
+          "name": "Complex Numbers",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Probability",
+          "branch": null,
+          "count": 30
+        },
+        {
+          "name": "Statistics",
+          "branch": null,
+          "count": 20
+        }
+      ],
+      "sets": [
+        {
+          "setNo": 1,
+          "chapters": [
+            "Basics of Mathematics",
+            "Quadratic Equations",
+            "Sequences & Series"
+          ],
+          "count": 50
+        },
+        {
+          "setNo": 2,
+          "chapters": [
+            "Trigonometry"
+          ],
+          "count": 50
+        },
+        {
+          "setNo": 3,
+          "chapters": [
+            "Permutation & Combination",
+            "Binomial Theorem"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 4,
+          "chapters": [
+            "Straight Lines",
+            "Circles"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 5,
+          "chapters": [
+            "Parabola",
+            "Ellipse",
+            "Hyperbola"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 6,
+          "chapters": [
+            "Matrices",
+            "Determinants"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 7,
+          "chapters": [
+            "Sets & Relations",
+            "Functions",
+            "Inverse Trigonometry"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 8,
+          "chapters": [
+            "Limits",
+            "Continuity & Differentiability",
+            "Application of Derivatives"
+          ],
+          "count": 80
+        },
+        {
+          "setNo": 9,
+          "chapters": [
+            "Indefinite Integration",
+            "Definite Integration"
+          ],
+          "count": 65
+        },
+        {
+          "setNo": 10,
+          "chapters": [
+            "Area Under Curves",
+            "Differential Equation"
+          ],
+          "count": 60
+        },
+        {
+          "setNo": 11,
+          "chapters": [
+            "Three Dimensional Geometry",
+            "Vector Algebra"
+          ],
+          "count": 70
+        },
+        {
+          "setNo": 12,
+          "chapters": [
+            "Complex Numbers",
+            "Probability",
+            "Statistics"
+          ],
+          "count": 80
+        }
+      ]
+    }
+  ]
+}
